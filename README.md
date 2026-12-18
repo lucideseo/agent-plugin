@@ -47,6 +47,10 @@ mcp_servers:
 clawhub install lucideseo
 ```
 
+**Cline**
+
+Ask Cline to install it from this repo, or follow [llms-install.md](llms-install.md): add `https://mcp.lucideseo.com` as a Streamable HTTP server with your API key in the `Authorization` header.
+
 **Grok Build, Rakazo and other agent apps:** install LucideSEO from their plugin directory, or add the MCP server `https://mcp.lucideseo.com` yourself.
 
 **Other apps** (Cursor, VS Code, Windsurf, ChatGPT and more): see the [setup guide](https://lucideseo.com/mcp).
@@ -66,7 +70,9 @@ mcp.json                         The LucideSEO MCP server (Agent Plugins format)
 .claude-plugin/marketplace.json  Lets Claude Code install it from this repo
 .mcp.json                        The LucideSEO MCP server for Claude Code
 skills/lucideseo/SKILL.md        How your agent should use the tools
+llms-install.md                  Setup steps for agents that install MCP servers (Cline)
 assets/icon.svg                  Icon
+assets/icon-400.png              Icon, 400×400 PNG
 ```
 
 ## Network access
