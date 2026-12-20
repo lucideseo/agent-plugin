@@ -32,6 +32,8 @@ hermes plugins install lucideseo
 hermes plugins enable lucideseo
 ```
 
+Hermes asks you before each call that changes your LucideSEO workspace or uses a page from your plan (the plugin sets the server's trust to `untrusted`).
+
 To sign in with OAuth, add this to `~/.hermes/config.yaml`, then run `hermes mcp login lucideseo`:
 
 ```yaml
