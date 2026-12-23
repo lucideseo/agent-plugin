@@ -32,7 +32,7 @@ hermes plugins install lucideseo
 hermes plugins enable lucideseo
 ```
 
-Hermes asks you before each call that changes your LucideSEO workspace or uses a page from your plan (the plugin sets the server's trust to `untrusted`).
+The plugin sets the server's trust to `untrusted`, so Hermes asks you before it uses LucideSEO's tools. Hermes 1.0 and later asks for every tool; you can allow each one once, for the session or always. Earlier versions ask only for tools that change your workspace or use a page from your plan.
 
 To sign in with OAuth, add this to `~/.hermes/config.yaml`, then run `hermes mcp login lucideseo`:
 
@@ -41,7 +41,10 @@ mcp_servers:
   lucideseo:
     url: "https://mcp.lucideseo.com"
     auth: oauth
+    trust: untrusted
 ```
+
+Keep the `trust: untrusted` line. In some Hermes versions this entry replaces the plugin's own settings, so without it Hermes wouldn't ask first.
 
 **OpenClaw**
 
